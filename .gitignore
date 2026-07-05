@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Node / JavaScript
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+chat_history/
+
+projects/
